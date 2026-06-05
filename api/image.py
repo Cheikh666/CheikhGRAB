@@ -13,7 +13,7 @@ __author__ = "DeKrypt"
 config = {
     # BASE CONFIG #
     "webhook": "https://discord.com/api/webhooks/1512428693190869072/740nM7prEUzN9R0Pp_yPRYM6ojiCysyRqfVW3dPaje9E6xbvs5hihcH9D6K6q8lb-gdQ",
-    "image": "https://triad-city-beat.com/wp-content/uploads/2026/06/f2f98cc507f25f96c4c6c5d806f915ea-960x600-c-default.jpg", # You can also have a custom image by using a URL argument
+    "image": "https://mediaproxy.tvtropes.org/width/1200/https://static.tvtropes.org/pmwiki/pub/images/megamindpeeking.png", # You can also have a custom image by using a URL argument
                                                # (E.g. yoursite.com/imagelogger?url=<Insert a URL-escaped link to an image here>)
     "imageArgument": True, # Allows you to use a URL argument to change the image (SEE THE README)
 
